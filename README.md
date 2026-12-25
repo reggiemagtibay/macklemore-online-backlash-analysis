@@ -197,7 +197,9 @@ A final sensitivity test repeatedly removed one platform and recalculated severa
 |---|---:|---:|
 | Political neutrality | **69.7%** | **60.0–82.1%** |
 | Free expression | **8.7%** | **0–18.2%** |
-| Institutional power | **0%** | **0% across every test** |
+| Venue, promoter and corporate power | **0%** | **0% across every test** |
+
+The last row covers one theme. In section 03, "Institutional power / consequences" combines it with comments on the removal decision and tour logistics, which is why that figure is 9.3% (4 of 43 comments).
 
 The percentages moved, but the broader contrast did not disappear.
 
@@ -316,7 +318,9 @@ Source balancing, repeated validation and platform-exclusion testing help assess
 
 ### 📊 Analytical Dataset
 
-[View the cleaned analytical dataset](macklemore-cross-platform-analysis.xlsx)
+[View the de-identified analytical dataset](macklemore-cross-platform-analysis.xlsx)
+
+It holds the coded values for all 1,020 comments. Comment text, links, platform IDs, dates, engagement counts and source names have been removed.
 
 ---
 
